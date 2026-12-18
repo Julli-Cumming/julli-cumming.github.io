@@ -1,17 +1,34 @@
-# Portfólio profissional — Julli Cumming
+# 🌐 Portfólio Profissional — Julli Cumming
 
-Site estático responsivo, pronto para publicação no GitHub Pages.
+[![Site Online](https://img.shields.io/badge/Website-Online-10b981?logo=googlechrome&logoColor=white)](https://julli-cumming.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077b5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jullicumming/)
+[![GitHub](https://img.shields.io/badge/GitHub-Projetos-181717?logo=github&logoColor=white)](https://github.com/Julli-Cumming)
 
-## Publicar pelo GitHub Pages
-1. Entre em https://github.com/Julli-Cumming
-2. Crie um repositório público chamado `Julli-Cumming.github.io`.
-3. Envie o arquivo `index.html` para a raiz do repositório.
-4. Abra **Settings → Pages** e selecione a publicação pela branch `main` e pasta `/ (root)`, caso não seja ativado automaticamente.
-5. Aguarde a publicação. O endereço esperado será `https://julli-cumming.github.io/`.
+Repositório oficial do site de portfólio de **Julli Cumming**, Engenheiro de Qualidade Sênior e Especialista em TestOps e Automação de Testes.
 
-## Personalização antes de publicar
-- Confira os links do LinkedIn e GitHub.
-- Se desejar, acrescente e-mail profissional e links de projetos públicos.
-- Revise os textos para garantir que ferramentas e experiências estejam alinhadas ao que deseja divulgar.
+👉 **Acesse o site no ar:** [https://julli-cumming.github.io/](https://julli-cumming.github.io/)
 
-O conteúdo evita citar nomes de clientes, dados internos ou métricas não confirmadas.
+---
+
+## 👤 Sobre Mim
+Engenheiro de Qualidade Sênior com 10 anos de atuação sólida em Qualidade de Software, unindo estratégia de testes, automação E2E de alto desempenho e Inteligência Artificial para acelerar entregas seguras.
+
+* **Certificações:** CTFL · CTFL-AT · CTAL
+* **Especialização:** Pós-graduação em Engenharia de Qualidade e Testes de Software
+* **Core Stack:** Playwright (TypeScript), Robot Framework, Cypress, Google Gemini AI, Jira Cloud REST API, Xray Test Management e Datadog.
+
+---
+
+## 🚀 Projetos em Destaque no Portfólio
+
+1. **[AI-Driven TestOps Framework](https://github.com/Julli-Cumming/ai-testops-agentic-framework):**  
+   Orquestração contínua híbrida (Web Desktop & Mobile), subagentes de IA autônomos, ciclo de autorreparo de seletores (*Self-Healing Loop*) e integração determinística com Jira Cloud e Xray.
+
+2. **[Agentic TestOps Framework — Datadog & Xray](https://github.com/Julli-Cumming/agentic-testops-observability-framework):**  
+   Observabilidade em nuvem, inspeção de traces APM e logs de microsserviços via Datadog, renderização headless de evidências em alta resolução (Dark Mode) e sincronização contínua via GraphQL.
+
+---
+
+## 📬 Contato
+* **LinkedIn:** [linkedin.com/in/jullicumming/](https://www.linkedin.com/in/jullicumming/)
+* **E-mail:** [jullicumming@gmail.com](mailto:jullicumming@gmail.com)
