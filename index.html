@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -46,9 +46,9 @@ footer{padding:28px 0;color:#888;font-size:.85rem;border-top:1px solid var(--lin
 <article class="card"><div class="number">01 — TESTES</div><h3>Estratégia e execução</h3><p>Testes funcionais, exploratórios, regressivos, mobile, E2E, análise de riscos e validação de critérios de aceite.</p></article>
 <article class="card"><div class="number">02 — AUTOMAÇÃO</div><h3>Automação de testes</h3><p>Experiência com Cypress e Maestro, além de conhecimentos em Playwright para ampliar a cobertura e a eficiência dos testes.</p></article>
 <article class="card"><div class="number">03 — PROCESSOS</div><h3>Qualidade contínua</h3><p>Atuação colaborativa com Produto e Desenvolvimento, práticas de Shift Left Testing, documentação e melhoria contínua.</p></article>
-<article class="card"><div class="number">04 — FERRAMENTAS</div><h3>Ecossistema de QA</h3><p>Jira, Datadog, VS Code e ferramentas de apoio à análise, rastreabilidade e execução dos testes.</p></article>
+<article class="card"><div class="number">04 — FERRAMENTAS</div><h3>Ecossistema de QA</h3><p>Azure DevOps, Jira, Datadog, VS Code e ferramentas de apoio à análise, rastreabilidade e execução dos testes.</p></article>
 </div>
-<div class="tags"><span class="tag">Cypress</span><span class="tag">Maestro</span><span class="tag">Playwright</span><span class="tag">Jira</span><span class="tag">Datadog</span><span class="tag">VS Code</span><span class="tag">Testes mobile</span><span class="tag">E2E</span><span class="tag">Regressão</span><span class="tag">Shift Left</span></div>
+<div class="tags"><span class="tag">Playwright</span><span class="tag">Cypress</span><span class="tag">Maestro</span><span class="tag">Azure DevOps</span><span class="tag">Jira</span><span class="tag">Datadog</span><span class="tag">VS Code</span><span class="tag">Testes mobile</span><span class="tag">E2E</span><span class="tag">Regressão</span><span class="tag">Shift Left</span></div>
 </div></section>
 
 <section id="ia"><div class="wrap"><div class="section-head"><div class="kicker">03 / Diferencial</div><h2>Inteligência Artificial aplicada à Qualidade.</h2></div>
@@ -58,9 +58,8 @@ footer{padding:28px 0;color:#888;font-size:.85rem;border-top:1px solid var(--lin
 <article class="card"><h3>Gestão de bugs</h3><p>Suporte à organização de evidências, descrição de defeitos e preparação de informações para registro e acompanhamento.</p></article>
 <article class="card"><h3>Automação</h3><p>IA como assistente no desenvolvimento e aprimoramento de scripts, mantendo revisão técnica e validação humana.</p></article>
 </div>
-<div class="tags"><span class="tag">Gemini CLI</span><span class="tag">Gemini Enterprise</span><span class="tag">GitHub Copilot</span><span class="tag">Claude</span><span class="tag">Jira + Datadog + VS Code</span></div>
+<div class="tags"><span class="tag">Gemini CLI</span><span class="tag">Gemini Enterprise</span><span class="tag">GitHub Copilot</span><span class="tag">Claude</span><span class="tag">Azure DevOps + Jira + Datadog</span></div>
 </div></section>
-
 
 <section id="projetos"><div class="wrap"><div class="section-head"><div class="kicker">04 / Projetos em Destaque</div><h2>Arquitetura, Automação Web, Mobile e Observabilidade.</h2></div>
 <div style="display: grid; gap: 24px;">
@@ -120,11 +119,39 @@ Framework de TestOps orientado à telemetria e observabilidade em nuvem. Inspeç
 </div>
 </div>
 
+<!-- PROJETO 3: Azure DevOps QA Executive Reporter -->
+<div class="card" style="border-left: 4px solid #0284c7; padding: 32px; background: linear-gradient(135deg, var(--panel) 0%, #0c2340 100%);">
+<div class="number" style="color: #38bdf8;">DESTAQUE 03 · DEVOPS METRICS & GENAI INSIGHTS</div>
+<h3 style="font-size: 1.5rem; margin-bottom: 12px; color: var(--text);">Azure DevOps QA Executive Reporter: AI Insights & Google Slides</h3>
+<p style="color: var(--muted); font-size: 1.05rem; margin-bottom: 18px;">
+Pipeline automatizado de TestOps e Inteligência Artificial que extrai indicadores reais de qualidade de software do <strong>Azure DevOps Boards via WIQL</strong>, gera uma <strong>síntese qualitativa executiva via Google Gemini AI SDK</strong> e injeta os indicadores diretamente em apresentações do <strong>Google Slides via Webhooks</strong>.
+</p>
+<ul style="color: #ccc; margin: 0 0 22px 20px; line-height: 1.7; font-size: 0.95rem;">
+  <li><strong>Extração Determinística (WIQL):</strong> Consulta automatizada de bugs, severidades e tempo de ciclo diretamente na API REST v7.1 do Azure DevOps.</li>
+  <li><strong>Síntese Qualitativa com Google Gemini:</strong> Prompt engineering especializado em QA para transformar métricas numéricas em análises estratégicas para liderança e stakeholders.</li>
+  <li><strong>Injeção Automática no Google Slides:</strong> Atualização dinâmica de apresentações mensais via webhook e tags padronizadas (<code>{{TOTAL_BUGS}}</code>, <code>{{CYCLE_TIME}}</code>, <code>{{RESUMO_QUALITATIVO}}</code>).</li>
+  <li><strong>Agentes Especialistas (.gemini):</strong> Subagentes autônomos integrados para laudos de bugs e elaboração de cenários de teste Gherkin/BDD.</li>
+</ul>
+<div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap;">
+  <a class="btn primary" style="background: linear-gradient(135deg, #0284c7, #0369a1); border-color: #38bdf8;" href="https://github.com/Julli-Cumming/azure-devops-qa-executive-reporter" target="_blank" rel="noopener">Acessar Repositório no GitHub ↗</a>
+</div>
+<div class="tags" style="margin-top: 20px;">
+  <span class="tag">Azure DevOps REST API</span>
+  <span class="tag">Google Gemini AI</span>
+  <span class="tag">Node.js</span>
+  <span class="tag">Google Slides Webhook</span>
+  <span class="tag">TestOps</span>
+  <span class="tag">WIQL</span>
+  <span class="tag">Executive Reporting</span>
+  <span class="tag">GenAI</span>
+</div>
+</div>
+
 <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
 
-<!-- PROJETO 3: Automação E2E Web - SauceDemo -->
+<!-- PROJETO 4: Automação E2E Web - SauceDemo -->
 <div class="card" style="border-left: 4px solid #06b6d4; padding: 28px; background: var(--panel);">
-<div class="number" style="color: #22d3ee;">DESTAQUE 03 · AUTOMAÇÃO WEB E2E</div>
+<div class="number" style="color: #22d3ee;">DESTAQUE 04 · AUTOMAÇÃO WEB E2E</div>
 <h3 style="font-size: 1.3rem; margin-bottom: 10px; color: var(--text);">Automação E2E Web: SauceDemo com Playwright</h3>
 <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 16px;">
 Suíte de testes end-to-end em <strong>Playwright com TypeScript</strong> para a plataforma de e-commerce SauceDemo. Implementa Page Object Model (POM), validação de jornada completa de compra, ordenação de catálogo e esteira automatizada no <strong>GitHub Actions</strong>.
@@ -141,9 +168,9 @@ Suíte de testes end-to-end em <strong>Playwright com TypeScript</strong> para a
 </div>
 </div>
 
-<!-- PROJETO 4: Automação Mobile com Maestro -->
+<!-- PROJETO 5: Automação Mobile com Maestro -->
 <div class="card" style="border-left: 4px solid #10b981; padding: 28px; background: var(--panel);">
-<div class="number" style="color: #34d399;">DESTAQUE 04 · AUTOMAÇÃO MOBILE</div>
+<div class="number" style="color: #34d399;">DESTAQUE 05 · AUTOMAÇÃO MOBILE</div>
 <h3 style="font-size: 1.3rem; margin-bottom: 10px; color: var(--text);">Automação Mobile com Maestro (.maestro)</h3>
 <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 16px;">
 Automação moderna para aplicativos móveis (Android & iOS) utilizando o framework <strong>Maestro</strong>. Fluxos declarativos em YAML cobrindo jornadas críticas de usuário, transações, resgate de benefícios, scripts reutilizáveis e asserções resilientes.
